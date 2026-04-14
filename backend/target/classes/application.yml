@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: attendance-system
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+
+attendance:
+  data-file: data/attendance.json
+  check-in-start: "08:00:00"
+  check-in-end: "09:00:00"
+  late-threshold: "08:30:00"

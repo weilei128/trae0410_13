@@ -1,0 +1,9 @@
+com\attendance\AttendanceApplication.class
+com\attendance\common\Result.class
+com\attendance\exception\GlobalExceptionHandler.class
+com\attendance\controller\AttendanceController.class
+com\attendance\entity\AttendanceRecord.class
+com\attendance\constant\AttendanceStatus.class
+com\attendance\entity\Student.class
+com\attendance\config\WebConfig.class
+com\attendance\service\AttendanceService.class
